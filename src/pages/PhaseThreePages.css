@@ -1,0 +1,172 @@
+.phase-three-page { display: flex; flex-direction: column; gap: 16px; }
+.phase-three-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.phase-three-heading > div > span { color: #d6996b; font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+.phase-three-heading h2 { margin: 7px 0 5px; color: #eeece8; font-size: 20px; font-weight: 570; letter-spacing: -.4px; }
+.phase-three-heading p { max-width: 760px; margin: 0; color: #929398; font-size: 10px; line-height: 1.65; }
+.phase-three-heading > strong { display: flex; align-items: center; gap: 7px; padding: 8px 10px; color: #c7a17e; background: #28211d; border: 1px solid #453226; border-radius: 5px; font-size: 9px; font-weight: 550; white-space: nowrap; }
+.geofence-workspace { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(290px, .75fr); align-items: start; gap: 14px; }
+.geofence-map-column, .geofence-editor-panel { display: flex; min-width: 0; flex-direction: column; gap: 12px; }
+.geofence-map-column .intelligence-map { min-height: 420px; }
+.phase-three-map-note { display: flex; align-items: center; gap: 7px; padding: 9px 11px; color: #a4a4a5; background: #191a1d; border: 1px solid #2a2b2e; border-radius: 6px; font-size: 9px; }
+.phase-three-map-note svg { flex: 0 0 auto; color: #d79b69; }
+.phase-three-list-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.phase-three-list-heading h3 { margin: 0; color: #dedcd8; font-size: 11px; font-weight: 570; }
+.phase-three-list-heading > span { color: #8e9094; font-size: 8px; }
+.phase-three-button, .phase-three-icon-button { display: inline-flex; min-height: 31px; align-items: center; justify-content: center; gap: 6px; padding: 0 9px; border: 1px solid #38393d; border-radius: 5px; cursor: pointer; font-size: 9px; }
+.phase-three-button--quiet, .phase-three-icon-button { color: #c8c6c1; background: #222326; }
+.phase-three-button--quiet:hover, .phase-three-icon-button:hover { background: #2b2c2f; }
+.phase-three-button--primary { color: #201813; background: #e99a5c; border-color: #e99a5c; font-weight: 650; }
+.phase-three-button--primary:hover:not(:disabled) { background: #f0ad74; }
+.phase-three-button:disabled { opacity: .44; cursor: not-allowed; }
+.phase-three-icon-button { width: 31px; padding: 0; color: #e2907b; }
+.zone-list, .zone-form, .geofence-event-list, .alert-history-list { overflow: hidden; background: #18191c; border: 1px solid #2a2b2f; border-radius: 7px; }
+.zone-list { display: flex; flex-direction: column; }
+.zone-card { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-bottom: 1px solid #292a2d; }
+.zone-card:last-child { border-bottom: 0; }
+.zone-card--selected { background: #241e19; }
+.zone-card-main { display: flex; min-width: 0; flex: 1; align-items: center; gap: 8px; padding: 0; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
+.zone-card-icon { display: grid; width: 28px; height: 28px; flex: 0 0 auto; place-items: center; color: #e3a06b; background: #30241e; border-radius: 5px; }
+.zone-card-main > span:last-child { display: flex; min-width: 0; flex-direction: column; gap: 3px; }
+.zone-card-main strong { overflow: hidden; color: #dedcd8; font-size: 9px; font-weight: 560; text-overflow: ellipsis; white-space: nowrap; }
+.zone-card-main small { color: #898b90; font-size: 8px; }
+.zone-enabled-control { display: flex; align-items: center; gap: 4px; color: #999b9d; font-size: 8px; white-space: nowrap; }
+.zone-enabled-control input { accent-color: #e89455; }
+.zone-form { display: flex; flex-direction: column; gap: 10px; padding: 12px; }
+.zone-form > label, .zone-form .phase-three-form-row label, .alert-history-toolbar label { display: flex; flex-direction: column; gap: 5px; color: #a4a5a8; font-size: 8px; font-weight: 550; }
+.zone-form input, .zone-form select, .alert-history-toolbar select { width: 100%; min-height: 32px; padding: 0 9px; color: #dedbd5; background: #222326; border: 1px solid #38393d; border-radius: 5px; font: inherit; font-size: 9px; outline: none; }
+.zone-form input:focus, .zone-form select:focus, .alert-history-toolbar select:focus { border-color: #bd8054; }
+.phase-three-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.optional-label { display: inline; color: #77797d; font-weight: 400; }
+.polygon-point-count { color: #d7d1c9; font-size: 9px; }
+.polygon-point-count span { color: #8d8e92; }
+.phase-three-coordinate-note { margin: -4px 0 0; color: #9c9b99; font-size: 8px; }
+.zone-form-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.phase-three-error { margin: 0; color: #ef9b88; font-size: 9px; }
+.geofence-event-list { max-height: 290px; overflow-y: auto; }
+.geofence-event-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 9px; padding: 9px 10px; border-bottom: 1px solid #292a2d; }
+.geofence-event-row:last-child { border-bottom: 0; }
+.geofence-event-row > span:nth-child(2) { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.geofence-event-row strong { color: #dedcd8; font-size: 9px; font-weight: 550; }
+.geofence-event-row small { overflow: hidden; color: #888a8e; font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.geofence-event-row time { color: #929398; font-size: 8px; white-space: nowrap; }
+.phase-three-empty { display: flex; min-height: 116px; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding: 17px; color: #9c9da1; text-align: center; }
+.phase-three-empty svg { color: #d9a06d; }
+.phase-three-empty strong { color: #d8d6d1; font-size: 10px; font-weight: 550; }
+.phase-three-empty span { max-width: 480px; font-size: 8px; line-height: 1.6; }
+.hazard-map-and-list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, .9fr); align-items: start; gap: 14px; }
+.hazard-map-and-list .intelligence-map { min-height: 520px; position: sticky; top: 16px; }
+.hazard-cluster-list, .risk-card-list { display: flex; flex-direction: column; gap: 10px; }
+.hazard-cluster-card, .risk-card { padding: 13px; background: #18191c; border: 1px solid #2a2b2f; border-radius: 7px; }
+.hazard-card-title { display: flex; align-items: center; gap: 8px; }
+.phase-three-status { width: fit-content; padding: 4px 6px; color: #e3b678; background: #30291f; border-radius: 4px; font-size: 8px; font-weight: 650; text-transform: uppercase; }
+.phase-three-status--suspected { color: #e79a84; background: #33231f; }
+.hazard-card-title > strong { color: #dedcd8; font-size: 9px; font-weight: 550; }
+.hazard-card-score { margin-left: auto; color: #e3a06b; font-size: 10px; font-weight: 650; }
+.hazard-cluster-card > p { margin: 9px 0; color: #a1a1a3; font-size: 9px; line-height: 1.6; }
+.hazard-card-facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.hazard-card-facts span { padding: 4px 6px; color: #aaa9a5; background: #222326; border-radius: 4px; font-size: 8px; }
+.hazard-card-location { display: block; margin-top: 9px; color: #85878c; font-size: 8px; }
+.hazard-evidence-list { margin-top: 9px; border-top: 1px solid #2c2d30; }
+.hazard-evidence-row { display: flex; align-items: center; gap: 7px; padding: 7px 0; border-bottom: 1px solid #292a2d; }
+.hazard-evidence-row:last-child { border-bottom: 0; }
+.evidence-dot { width: 7px; height: 7px; flex: 0 0 auto; background: #d4ae73; border-radius: 50%; }
+.evidence-dot--high, .evidence-dot--critical { background: #e47f6e; }
+.evidence-dot--medium { background: #dcaa62; }
+.hazard-evidence-row > span:nth-child(2) { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 3px; }
+.hazard-evidence-row strong { color: #d5d3cf; font-size: 8px; font-weight: 550; }
+.hazard-evidence-row small, .hazard-evidence-row time { color: #898b90; font-size: 8px; }
+.approach-warning-panel { display: flex; flex-direction: column; gap: 7px; padding: 11px; background: #18191c; border: 1px solid #2a2b2f; border-radius: 7px; }
+.approach-warning-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; padding-top: 7px; border-top: 1px solid #2c2d30; }
+.approach-warning-row > span:nth-child(2) { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.approach-warning-row strong { color: #dedcd8; font-size: 8px; font-weight: 550; }
+.approach-warning-row small { overflow: hidden; color: #929398; font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.approach-warning-row time { color: #898b90; font-size: 8px; white-space: nowrap; }
+.approach-warning-panel > p { margin: 0; color: #929398; font-size: 8px; line-height: 1.6; }
+.risk-card-summary { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid #2c2d30; }
+.risk-score { display: flex; width: 60px; height: 60px; flex: 0 0 auto; align-items: center; justify-content: center; color: #e4a06a; background: #2c231e; border: 1px solid #4d382b; border-radius: 50%; font-size: 18px; font-weight: 650; }
+.risk-score small { margin-top: 8px; font-size: 8px; font-weight: 450; }
+.risk-score--high { color: #ef8674; background: #30221f; border-color: #59382f; }
+.risk-score--elevated { color: #e7a469; }
+.risk-score--guarded { color: #dfb977; }
+.risk-card-summary h3 { margin: 5px 0 3px; color: #e0ddd8; font-size: 11px; font-weight: 560; text-transform: capitalize; }
+.risk-card-summary p { margin: 0; color: #8f9094; font-size: 8px; }
+.risk-factor-list { display: grid; gap: 9px; padding: 12px 0; }
+.risk-factor { display: grid; grid-template-columns: minmax(140px, .7fr) minmax(80px, 1fr) 25px; align-items: center; gap: 9px; }
+.risk-factor > span { color: #a5a5a6; font-size: 8px; }
+.risk-factor > div { height: 5px; overflow: hidden; background: #2d2e31; border-radius: 4px; }
+.risk-factor > div i { display: block; height: 100%; background: #dc9259; border-radius: inherit; }
+.risk-factor > strong { color: #cfb293; font-size: 8px; text-align: right; }
+.risk-explanation { margin: 0; padding-top: 10px; color: #9b9b9d; border-top: 1px solid #2c2d30; font-size: 8px; line-height: 1.6; }
+.alert-history-toolbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.alert-history-toolbar label { width: min(250px, 100%); }
+.alert-history-toolbar > span { padding-bottom: 7px; color: #929398; font-size: 8px; letter-spacing: .4px; }
+.alert-history-list { max-height: calc(100vh - 270px); overflow-y: auto; }
+.alert-history-item { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 11px 13px; border-bottom: 1px solid #292a2d; }
+.alert-history-item:last-child { border-bottom: 0; }
+.alert-history-icon { display: grid; width: 28px; height: 28px; place-items: center; color: #d5af75; background: #30291f; border-radius: 6px; }
+.alert-history-icon--high, .alert-history-icon--critical { color: #e89883; background: #322320; }
+.alert-history-icon--medium { color: #dcb06e; }
+.alert-history-copy { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.alert-history-copy strong { color: #dedcd8; font-size: 9px; font-weight: 570; }
+.alert-history-copy small { overflow: hidden; color: #8f9094; font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.alert-history-copy > span, .alert-history-item time { color: #898b90; font-size: 8px; }
+.alert-history-item time { white-space: nowrap; }
+
+@media (max-width: 950px) {
+  .geofence-workspace, .hazard-map-and-list { grid-template-columns: minmax(0, 1fr); }
+  .hazard-map-and-list .intelligence-map { position: relative; top: auto; min-height: 360px; }
+  .geofence-map-column .intelligence-map { min-height: 360px; }
+}
+
+@media (max-width: 650px) {
+  .phase-three-heading { align-items: flex-start; flex-direction: column; }
+  .alert-history-toolbar { align-items: flex-start; flex-direction: column; }
+  .alert-history-list { max-height: none; }
+  .alert-history-item { grid-template-columns: 30px minmax(0, 1fr); }
+  .alert-history-item time { grid-column: 2; }
+  .geofence-event-row { grid-template-columns: auto minmax(0, 1fr); }
+  .geofence-event-row time { grid-column: 2; }
+}
+
+.geofencing-page { min-width: 0; }
+.geofence-toolbar { display: flex; align-items: center; gap: 8px; }
+.geofence-toolbar > label { display: flex; min-width: 180px; flex: 1; align-items: center; gap: 7px; padding: 0 9px; color: #999b9e; background: #191a1d; border: 1px solid #303135; border-radius: 5px; }
+.geofence-toolbar > label input { width: 100%; min-height: 34px; color: #dedbd5; background: transparent; border: 0; outline: 0; font: inherit; font-size: 9px; }
+.geofence-toolbar > select { min-height: 34px; padding: 0 9px; color: #d7d4ce; background: #222326; border: 1px solid #38393d; border-radius: 5px; font-size: 9px; }
+.geofence-page-message, .geofence-page-notice { display: flex; align-items: center; gap: 7px; padding: 9px 11px; border-radius: 6px; font-size: 9px; line-height: 1.5; }
+.geofence-page-message { color: #f0a08d; background: #2b201e; border: 1px solid #59352e; }
+.geofence-page-notice { color: #a7cfb1; background: #1b2821; border: 1px solid #304a38; }
+.geofence-persistent-form textarea { min-height: 56px; padding: 8px 9px; resize: vertical; color: #dedbd5; background: #222326; border: 1px solid #38393d; border-radius: 5px; font: inherit; font-size: 9px; }
+.geofence-persistent-form input[type="color"] { min-height: 32px; padding: 3px; }
+.geofence-checkbox-group { display: grid; gap: 7px; padding: 9px; color: #aaa9a5; background: #202124; border: 1px solid #303135; border-radius: 5px; font-size: 8px; }
+.geofence-checkbox-group label { display: flex; align-items: center; gap: 7px; }
+.geofence-checkbox-group input, .geofence-weekdays input { accent-color: #e89455; }
+.geofence-weekdays { min-width: 0; margin: 0; padding: 8px; border: 1px solid #303135; border-radius: 5px; }
+.geofence-weekdays legend { padding: 0 4px; color: #a4a5a8; font-size: 8px; }
+.geofence-weekdays > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.geofence-weekdays label { display: inline-flex; align-items: center; gap: 4px; color: #c4c0b9; font-size: 8px; }
+.geofence-event-row--persisted { align-items: start; }
+.geofence-event-row--persisted small { overflow: visible; text-overflow: clip; white-space: normal; line-height: 1.45; }
+.geofence-event-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.geofence-event-actions button { min-height: 25px; padding: 0 7px; color: #e0b48d; background: #28221e; border: 1px solid #49372b; border-radius: 4px; cursor: pointer; font-size: 8px; }
+.geofence-event-actions button:disabled { opacity: .5; cursor: wait; }
+.geofence-alert-status { color: #b6b7b9; font-size: 8px; text-transform: uppercase; }
+.geofence-alert-status--open { color: #e6a76c; }
+.geofence-alert-status--acknowledged { color: #a4c1dc; }
+.geofence-alert-status--resolved { color: #91be9b; }
+.geofence-provider-note { margin: 0; color: #85878b; font-size: 8px; line-height: 1.5; }
+.geofence-audit-panel { display: flex; flex-direction: column; gap: 7px; padding: 11px; background: #18191c; border: 1px solid #2a2b2f; border-radius: 7px; }
+.geofence-audit-row { display: flex; justify-content: space-between; gap: 8px; padding-top: 7px; color: #c7c4be; border-top: 1px solid #2c2d30; font-size: 8px; }
+.geofence-audit-row time { flex: 0 0 auto; color: #898b90; }
+.zone-card--archived { opacity: .65; }
+
+@media (max-width: 650px) {
+  .geofence-toolbar { align-items: stretch; flex-wrap: wrap; }
+  .geofence-toolbar > label { flex-basis: 100%; }
+  .geofence-toolbar > select { flex: 1; }
+  .geofence-toolbar > button { flex: 1; }
+  .geofence-event-row--persisted { grid-template-columns: minmax(0, 1fr); }
+  .geofence-event-actions { align-items: flex-start; flex-direction: row; flex-wrap: wrap; }
+  .geofence-event-actions time { width: 100%; }
+  .geofence-audit-row { flex-direction: column; }
+}

@@ -1,0 +1,99 @@
+.intelligence-map {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  background: #171d1e;
+  border: 1px solid #2d3031;
+  border-radius: 8px;
+}
+
+.intelligence-map-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.intelligence-map--drawing .intelligence-map-canvas,
+.intelligence-map--drawing .maplibregl-canvas {
+  cursor: crosshair;
+}
+
+.intelligence-map-message {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 20px;
+  color: #b7b8b8;
+  background: rgb(18 20 21 / 76%);
+  font-size: 11px;
+  text-align: center;
+}
+
+.intelligence-map-warning {
+  position: absolute;
+  top: 54px;
+  left: 10px;
+  max-width: min(390px, calc(100% - 20px));
+  padding: 8px 10px;
+  color: #e6bf8c;
+  background: rgb(36 29 22 / 94%);
+  border: 1px solid #55402c;
+  border-radius: 5px;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.intelligence-map-layers {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  gap: 10px;
+  padding: 9px 11px;
+  color: #dedbd5;
+  background: rgb(20 21 22 / 92%);
+  border: 1px solid #414244;
+  border-radius: 6px;
+  font-size: 9px;
+}
+
+.intelligence-map-layers label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.intelligence-map-layers input {
+  accent-color: #e99359;
+}
+
+.intelligence-map-attribution {
+  position: absolute;
+  right: 6px;
+  bottom: 5px;
+  padding: 3px 5px;
+  color: #e1e3e3;
+  background: rgb(20 21 22 / 76%);
+  border-radius: 3px;
+  font-size: 8px;
+  pointer-events: none;
+}
+
+.intelligence-map .maplibregl-ctrl-group {
+  overflow: hidden;
+  background: #202224;
+  border: 1px solid #494b4e;
+  box-shadow: none;
+}
+
+.intelligence-map .maplibregl-ctrl-group button {
+  filter: invert(.86);
+}
+
+@media (max-width: 650px) {
+  .intelligence-map { min-height: 290px; }
+  .intelligence-map-layers { top: auto; right: 8px; bottom: 24px; flex-direction: column; gap: 6px; }
+}

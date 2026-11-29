@@ -1,0 +1,176 @@
+.vehicle-health-page { display: flex; flex-direction: column; gap: 14px; }
+.vehicle-health-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.vehicle-health-overline, .vehicle-health-panel-heading > div > span, .vehicle-health-form-heading > div > span { color: #c28b64; font-size: 8px; font-weight: 700; letter-spacing: .9px; }
+.vehicle-health-heading h2 { margin: 6px 0 5px; color: #eeece8; font-size: 21px; font-weight: 610; letter-spacing: -.3px; }
+.vehicle-health-heading p { max-width: 700px; margin: 0; color: #96979b; font-size: 10px; line-height: 1.6; }
+.vehicle-health-role { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; padding: 6px 8px; color: #d3a27a; background: #28211d; border: 1px solid #453226; border-radius: 5px; font-size: 8px; font-weight: 700; text-transform: uppercase; }
+.vehicle-health-role--readonly { color: #a7aaa9; background: #222326; border-color: #38393d; }
+.vehicle-health-notice { margin: 0; padding: 9px 11px; color: #b6d2b7; background: #1d2921; border: 1px solid #314637; border-radius: 6px; font-size: 9px; }
+.vehicle-health-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.vehicle-health-summary-card { min-width: 0; padding: 12px 13px; background: #18191c; border: 1px solid #2a2b2f; border-radius: 7px; }
+.vehicle-health-summary-card > div { display: flex; align-items: center; gap: 7px; color: #a3a4a8; font-size: 8px; }
+.vehicle-health-summary-card > div svg { color: #dd9c68; }
+.vehicle-health-summary-card > strong { display: block; margin-top: 9px; color: #eeeae4; font-size: 20px; font-weight: 620; }
+.vehicle-health-summary-card > small { display: block; min-height: 22px; margin-top: 3px; color: #7f8186; font-size: 7px; line-height: 1.45; }
+.vehicle-health-status-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; }
+.vehicle-health-status-count { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; background: #18191c; border: 1px solid #2a2b2f; border-radius: 6px; }
+.vehicle-health-status-count span { color: #a4a5a8; font-size: 8px; }
+.vehicle-health-status-count strong { color: #e8e5df; font-size: 13px; }
+.vehicle-health-status-count--excellent strong, .vehicle-health-status-count--good strong { color: #a8c9aa; }
+.vehicle-health-status-count--warning strong { color: #e4b574; }
+.vehicle-health-status-count--critical strong, .vehicle-health-status-count--severe strong { color: #e99a87; }
+.vehicle-health-state { display: flex; min-height: 86px; align-items: center; justify-content: center; gap: 9px; padding: 12px; color: #b2b1ad; background: #18191c; border: 1px solid #2a2b2f; border-radius: 7px; font-size: 9px; }
+.vehicle-health-spinner { color: #e49a62; animation: vehicle-health-spin 1s linear infinite; }
+@keyframes vehicle-health-spin { to { transform: rotate(360deg); } }
+.vehicle-health-error { align-items: flex-start; justify-content: flex-start; color: #dda797; }
+.vehicle-health-error > svg { flex: 0 0 auto; }
+.vehicle-health-error > div { flex: 1; }
+.vehicle-health-error strong { color: #e7d5ce; font-size: 9px; }
+.vehicle-health-error p { margin: 4px 0 0; color: #c5a79f; font-size: 8px; line-height: 1.5; overflow-wrap: anywhere; }
+.vehicle-health-error button, .vehicle-health-inline-retry { display: inline-flex; align-items: center; gap: 5px; padding: 6px 8px; color: #e6b08c; background: #382920; border: 1px solid #5a3a2a; border-radius: 4px; cursor: pointer; font: inherit; font-size: 8px; white-space: nowrap; }
+.vehicle-health-filter-panel { display: flex; align-items: center; gap: 9px; padding: 9px 11px; background: #18191c; border: 1px solid #2a2b2f; border-radius: 6px; }
+.vehicle-health-filter-panel label { color: #a3a4a8; font-size: 8px; }
+.vehicle-health-filter-panel select, .vehicle-health-panel-heading select { min-width: 175px; min-height: 30px; padding: 0 8px; color: #dedbd5; color-scheme: dark; background: #222326; border: 1px solid #38393d; border-radius: 4px; font: inherit; font-size: 8px; }
+.vehicle-health-filter-panel > span { margin-left: auto; color: #7f8186; font-size: 8px; text-align: right; }
+.vehicle-health-empty, .vehicle-health-no-assessment { display: flex; min-height: 130px; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding: 18px; color: #929398; background: #18191c; border: 1px dashed #343539; border-radius: 7px; text-align: center; }
+.vehicle-health-empty svg, .vehicle-health-no-assessment svg { color: #d49a6c; }
+.vehicle-health-empty strong, .vehicle-health-no-assessment strong { color: #dedbd5; font-size: 10px; }
+.vehicle-health-empty p, .vehicle-health-no-assessment p { max-width: 500px; margin: 0; color: #888a8f; font-size: 8px; line-height: 1.55; }
+.vehicle-health-layout { display: grid; grid-template-columns: minmax(230px, .75fr) minmax(0, 1.7fr); align-items: start; gap: 11px; }
+.vehicle-health-list-panel, .vehicle-health-detail, .vehicle-health-form { min-width: 0; padding: 12px; background: #151619; border: 1px solid #292a2e; border-radius: 8px; }
+.vehicle-health-list-panel { display: flex; flex-direction: column; gap: 9px; }
+.vehicle-health-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 9px; }
+.vehicle-health-panel-heading h3, .vehicle-health-panel-heading h4 { margin: 4px 0 0; color: #e5e2dc; font-size: 11px; font-weight: 600; }
+.vehicle-health-panel-heading small { color: #85878c; font-size: 7px; text-align: right; }
+.vehicle-health-vehicle-list { display: flex; max-height: 580px; flex-direction: column; overflow: auto; border: 1px solid #292a2e; border-radius: 6px; }
+.vehicle-health-vehicle-card { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto 27px; align-items: center; gap: 7px; min-height: 55px; padding: 7px; color: inherit; background: #18191c; border: 0; border-bottom: 1px solid #292a2e; cursor: pointer; text-align: left; }
+.vehicle-health-vehicle-card:last-child { border-bottom: 0; }
+.vehicle-health-vehicle-card:hover { background: #202124; }
+.vehicle-health-vehicle-card--selected { background: #28211d; box-shadow: inset 2px 0 #d8925d; }
+.vehicle-health-vehicle-icon { display: grid; width: 27px; height: 27px; place-items: center; color: #dfa06c; background: #30251f; border-radius: 5px; }
+.vehicle-health-vehicle-copy { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.vehicle-health-vehicle-copy strong { overflow: hidden; color: #e1ded8; font-size: 8px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.vehicle-health-vehicle-copy small { overflow: hidden; color: #81838a; font-size: 7px; text-overflow: ellipsis; white-space: nowrap; }
+.vehicle-health-badge { display: inline-flex; align-items: center; justify-content: center; width: fit-content; padding: 4px 6px; color: #b2b3b6; background: #27282b; border: 1px solid #35363a; border-radius: 4px; font-size: 7px; font-weight: 650; text-transform: uppercase; white-space: nowrap; }
+.vehicle-health-badge--excellent, .vehicle-health-badge--good { color: #a9c8a9; background: #202c23; border-color: #314636; }
+.vehicle-health-badge--warning { color: #e4be7d; background: #30291f; border-color: #51432d; }
+.vehicle-health-badge--critical, .vehicle-health-badge--severe { color: #e7a092; background: #30211f; border-color: #50302c; }
+.vehicle-health-badge--unknown { color: #a6a7aa; }
+.vehicle-health-card-score { color: #e7e4dd; font-size: 10px; text-align: right; }
+.vehicle-health-detail { display: flex; flex-direction: column; gap: 11px; }
+.vehicle-health-detail-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 1px 1px 8px; border-bottom: 1px solid #2a2b2f; }
+.vehicle-health-detail-heading > div:first-child > span { color: #c28b64; font-size: 7px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+.vehicle-health-detail-heading h3 { margin: 4px 0 3px; color: #f0ede8; font-size: 16px; font-weight: 610; }
+.vehicle-health-detail-heading p { margin: 0; color: #898b90; font-size: 8px; }
+.vehicle-health-score-row { display: flex; align-items: center; gap: 10px; padding: 9px; background: #1c1d20; border: 1px solid #2b2c30; border-radius: 6px; }
+.vehicle-health-score { display: flex; align-items: baseline; gap: 3px; min-width: 69px; color: #e9e6df; }
+.vehicle-health-score strong { font-size: 22px; font-weight: 650; }
+.vehicle-health-score > span { color: #929398; font-size: 8px; }
+.vehicle-health-score--excellent strong, .vehicle-health-score--good strong { color: #a9c8a9; }
+.vehicle-health-score--warning strong { color: #e4be7d; }
+.vehicle-health-score--critical strong, .vehicle-health-score--severe strong { color: #e7a092; }
+.vehicle-health-score-row > div:nth-child(2) { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 4px; }
+.vehicle-health-score-row > div:nth-child(2) strong { color: #dedbd5; font-size: 8px; text-transform: capitalize; }
+.vehicle-health-score-row > div:nth-child(2) small { color: #85868b; font-size: 7px; line-height: 1.45; }
+.vehicle-health-source-label { padding: 4px 6px; color: #c6aa8e; background: #2b251f; border: 1px solid #45372b; border-radius: 4px; font-size: 6px; font-weight: 700; letter-spacing: .4px; white-space: nowrap; }
+.vehicle-health-incomplete { display: flex; align-items: flex-start; gap: 7px; margin: 0; padding: 8px 9px; color: #d6bd94; background: #29251e; border: 1px solid #4a3a29; border-radius: 5px; font-size: 8px; line-height: 1.5; }
+.vehicle-health-incomplete svg { flex: 0 0 auto; color: #e1a966; }
+.vehicle-health-sensor-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.vehicle-health-sensor-card { min-width: 0; padding: 9px; background: #191a1d; border: 1px solid #2c2d31; border-radius: 6px; }
+.vehicle-health-sensor-card > div { display: flex; align-items: center; gap: 6px; color: #a0a1a5; font-size: 7px; }
+.vehicle-health-sensor-card > div svg { color: #dc9a66; }
+.vehicle-health-sensor-card > strong { display: block; overflow: hidden; margin-top: 8px; color: #e4e1db; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.vehicle-health-sensor-card > small { display: block; overflow: hidden; margin-top: 4px; color: #808287; font-size: 7px; text-overflow: ellipsis; white-space: nowrap; }
+.vehicle-health-tyres, .vehicle-health-trend-panel, .vehicle-health-issues { display: flex; flex-direction: column; gap: 8px; padding: 9px; background: #191a1d; border: 1px solid #2c2d31; border-radius: 6px; }
+.vehicle-health-tyre-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.vehicle-health-tyre { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px; background: #202124; border: 1px solid #303135; border-radius: 4px; }
+.vehicle-health-tyre > span { color: #9c9da1; font-size: 7px; }
+.vehicle-health-tyre > strong { color: #dedbd5; font-size: 8px; font-weight: 600; }
+.vehicle-health-tyre > small { color: #82848a; font-size: 7px; text-transform: capitalize; }
+.vehicle-health-tyre--low > small, .vehicle-health-tyre--high > small { color: #e5b878; }
+.vehicle-health-tyre--suspicious > small { color: #e49b89; }
+.vehicle-health-panel-heading select { min-width: 0; width: 155px; min-height: 27px; }
+.vehicle-health-chart { width: 100%; height: 190px; }
+.vehicle-health-chart-state { display: flex; min-height: 100px; align-items: center; justify-content: center; gap: 7px; color: #8d8f94; font-size: 8px; text-align: center; }
+.vehicle-health-chart-error { color: #d99d8d; }
+.vehicle-health-inline-retry { align-self: flex-start; }
+.vehicle-health-pagination { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 7px; border-top: 1px solid #2d2e31; }
+.vehicle-health-pagination > span { color: #929398; font-size: 7px; }
+.vehicle-health-pagination > div { display: flex; gap: 5px; }
+.vehicle-health-pagination button { min-height: 26px; padding: 0 7px; color: #d5d2cd; background: #242528; border: 1px solid #3a3b3f; border-radius: 4px; cursor: pointer; font: inherit; font-size: 7px; }
+.vehicle-health-pagination button:disabled { opacity: .4; cursor: not-allowed; }
+.vehicle-health-issue-list { display: flex; flex-direction: column; }
+.vehicle-health-issue { display: flex; align-items: flex-start; gap: 7px; padding: 7px 0; border-top: 1px solid #2c2d30; }
+.vehicle-health-issue-dot { width: 7px; height: 7px; flex: 0 0 auto; margin-top: 3px; background: #7e9f80; border-radius: 50%; }
+.vehicle-health-issue-dot--warning { background: #e2b16c; }
+.vehicle-health-issue-dot--critical { background: #e38375; }
+.vehicle-health-issue > div { display: flex; flex-direction: column; gap: 3px; }
+.vehicle-health-issue strong { color: #c8c6c1; font-size: 7px; font-weight: 500; line-height: 1.45; }
+.vehicle-health-issue small { color: #85868a; font-size: 6px; text-transform: capitalize; }
+.vehicle-health-no-issues { margin: 0; color: #929398; font-size: 8px; line-height: 1.5; }
+.vehicle-health-recommendations { display: flex; flex-direction: column; gap: 6px; padding: 0; margin: 0; list-style: none; }
+.vehicle-health-recommendations li { display: flex; flex-direction: column; gap: 4px; padding: 8px; background: #202124; border: 1px solid #303135; border-radius: 4px; }
+.vehicle-health-recommendations strong { color: #d8c5ae; font-size: 7px; font-weight: 550; line-height: 1.45; }
+.vehicle-health-recommendations span { color: #929398; font-size: 7px; line-height: 1.45; }
+.vehicle-health-recommendations small { color: #c89c72; font-size: 6px; text-transform: uppercase; }
+.vehicle-health-forms { display: grid; grid-template-columns: minmax(250px, .85fr) minmax(0, 1.3fr); align-items: start; gap: 11px; }
+.vehicle-health-form { display: flex; flex-direction: column; gap: 9px; }
+.vehicle-health-form-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.vehicle-health-form-heading h3 { margin: 4px 0 0; color: #e5e2dc; font-size: 11px; font-weight: 600; }
+.vehicle-health-form-heading > small { color: #83858a; font-size: 7px; text-align: right; }
+.vehicle-health-form > p { margin: 0; color: #898b90; font-size: 7px; line-height: 1.5; }
+.vehicle-health-threshold-grid, .vehicle-health-reading-grid, .vehicle-health-tyre-input-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.vehicle-health-threshold-grid label, .vehicle-health-field { display: flex; min-width: 0; flex-direction: column; gap: 4px; color: #a3a4a8; font-size: 7px; font-weight: 550; }
+.vehicle-health-threshold-grid label > span, .vehicle-health-field > span { color: #888a8f; font-weight: 400; }
+.vehicle-health-threshold-grid input, .vehicle-health-field input, .vehicle-health-field select { width: 100%; min-width: 0; min-height: 30px; padding: 0 7px; color: #dedbd5; color-scheme: dark; background: #222326; border: 1px solid #38393d; border-radius: 4px; font: inherit; font-size: 8px; }
+.vehicle-health-threshold-grid input:focus, .vehicle-health-field input:focus, .vehicle-health-field select:focus { border-color: #bd8054; outline: none; }
+.vehicle-health-threshold-grid input:disabled, .vehicle-health-field input:disabled, .vehicle-health-field select:disabled { opacity: .56; }
+.vehicle-health-field { grid-column: span 2; }
+.vehicle-health-reading-grid .vehicle-health-field { grid-column: span 1; }
+.vehicle-health-tyre-input-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 5px; border-top: 1px solid #2d2e31; }
+.vehicle-health-tyre-input-heading > div { display: flex; align-items: center; gap: 6px; color: #d4d0ca; font-size: 8px; }
+.vehicle-health-tyre-input-heading > div svg { color: #d89a68; }
+.vehicle-health-tyre-input-heading select { max-width: 180px; min-height: 29px; padding: 0 7px; color: #dedbd5; color-scheme: dark; background: #222326; border: 1px solid #38393d; border-radius: 4px; font: inherit; font-size: 7px; }
+.vehicle-health-form-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.vehicle-health-primary-button, .vehicle-health-secondary-button { display: inline-flex; min-height: 30px; align-items: center; justify-content: center; gap: 5px; padding: 0 9px; border: 1px solid #38393d; border-radius: 4px; cursor: pointer; font: inherit; font-size: 8px; }
+.vehicle-health-primary-button { color: #201813; background: #e99a5c; border-color: #e99a5c; font-weight: 650; }
+.vehicle-health-primary-button:hover:not(:disabled) { background: #f0ad74; }
+.vehicle-health-secondary-button { color: #c8c6c1; background: #222326; }
+.vehicle-health-primary-button:disabled { opacity: .5; cursor: not-allowed; }
+.vehicle-health-form-error { color: #ef9b88 !important; }
+.vehicle-health-readonly-note { padding: 7px 8px; color: #a4a5a8 !important; background: #202124; border: 1px solid #2d2e31; border-radius: 4px; }
+
+@media (max-width: 1050px) {
+  .vehicle-health-layout { grid-template-columns: minmax(210px, .7fr) minmax(0, 1.4fr); }
+  .vehicle-health-forms { grid-template-columns: 1fr; }
+  .vehicle-health-status-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 780px) {
+  .vehicle-health-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vehicle-health-layout { grid-template-columns: 1fr; }
+  .vehicle-health-vehicle-list { max-height: 300px; }
+}
+@media (max-width: 580px) {
+  .vehicle-health-heading { align-items: flex-start; flex-direction: column; }
+  .vehicle-health-heading h2 { font-size: 18px; }
+  .vehicle-health-summary { gap: 7px; }
+  .vehicle-health-summary-card { padding: 9px; }
+  .vehicle-health-summary-card > strong { font-size: 17px; }
+  .vehicle-health-status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vehicle-health-filter-panel { align-items: flex-start; flex-direction: column; }
+  .vehicle-health-filter-panel > span { margin-left: 0; text-align: left; }
+  .vehicle-health-vehicle-card { grid-template-columns: 27px minmax(0, 1fr) auto; }
+  .vehicle-health-card-score { display: none; }
+  .vehicle-health-score-row { align-items: flex-start; flex-wrap: wrap; }
+  .vehicle-health-source-label { margin-left: auto; }
+  .vehicle-health-sensor-grid { grid-template-columns: 1fr; }
+  .vehicle-health-tyre { align-items: flex-start; flex-direction: column; }
+  .vehicle-health-detail { padding: 9px; }
+  .vehicle-health-panel-heading { align-items: flex-start; }
+  .vehicle-health-panel-heading small { max-width: 135px; }
+  .vehicle-health-threshold-grid, .vehicle-health-reading-grid, .vehicle-health-tyre-input-grid { gap: 7px; }
+  .vehicle-health-form { padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vehicle-health-spinner { animation: none; }
+}

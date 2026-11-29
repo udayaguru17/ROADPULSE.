@@ -1,0 +1,123 @@
+.telemetry-ingestion-panel {
+  margin: 0 0 16px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, .09));
+  border-radius: 12px;
+  background: var(--surface-raised, #171a1b);
+  color: var(--text-primary, #f3f4f4);
+}
+
+.telemetry-ingestion-panel > summary {
+  padding: 13px 16px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+  list-style-position: inside;
+}
+
+.telemetry-ingestion-content {
+  padding: 0 16px 16px;
+}
+
+.telemetry-ingestion-content > p {
+  max-width: 760px;
+  margin: 0 0 12px;
+  color: var(--text-muted, #9da5a5);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.telemetry-ingestion-recovery {
+  margin-top: 8px !important;
+}
+
+.telemetry-ingestion-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.telemetry-ingestion-options label,
+.telemetry-ingestion-file {
+  display: grid;
+  gap: 6px;
+  color: var(--text-muted, #a4abab);
+  font-size: 11px;
+}
+
+.telemetry-ingestion-options select,
+.telemetry-ingestion-file input {
+  min-height: 36px;
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, .12));
+  border-radius: 8px;
+  background: #101213;
+  color: var(--text-primary, #f3f4f4);
+  font: inherit;
+}
+
+.telemetry-ingestion-options select {
+  min-width: 190px;
+  padding: 0 10px;
+}
+
+.telemetry-ingestion-file input {
+  max-width: 430px;
+  padding: 7px 10px;
+}
+
+.telemetry-ingestion-format {
+  margin-top: 8px !important;
+  font-size: 11px !important;
+}
+
+.telemetry-ingestion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.telemetry-ingestion-actions button {
+  min-height: 36px;
+  padding: 0 13px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #dc8548;
+  color: #141414;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.telemetry-ingestion-actions button:disabled {
+  cursor: not-allowed;
+  opacity: .48;
+}
+
+.telemetry-ingestion-actions .telemetry-ingestion-cancel {
+  border-color: var(--border-subtle, rgba(255, 255, 255, .12));
+  background: transparent;
+  color: var(--text-primary, #f3f4f4);
+}
+
+.telemetry-ingestion-result,
+.telemetry-ingestion-error,
+.telemetry-ingestion-locked {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.telemetry-ingestion-result,
+.telemetry-ingestion-locked {
+  background: rgba(99, 164, 120, .1);
+  color: #abd8b5;
+}
+
+.telemetry-ingestion-error {
+  background: rgba(220, 91, 72, .12);
+  color: #ffb1a3;
+}

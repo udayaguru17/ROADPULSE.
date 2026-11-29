@@ -1,0 +1,39 @@
+{
+  "name": "roadpulse",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "test": "node --test tests/engine.test.ts tests/telemetryPipeline.test.ts tests/telemetryHistory.test.ts tests/latestVehicleTelemetry.test.ts tests/telemetryPolling.test.ts tests/telemetryFileImport.test.ts tests/universalTelemetryIngestion.test.ts tests/historicalOperationalAnalytics.test.ts tests/historicalAnalyticsDashboard.test.ts tests/supabaseConnection.test.ts tests/organizationOnboarding.test.ts tests/fleetManagement.test.ts tests/supabaseTelemetryPersistence.test.ts tests/vehicleHealthEngine.test.ts tests/vehicleHealthService.test.ts tests/osrmRouting.test.ts",
+    "test:db": "node tests/runDatabaseIntegrity.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "lucide-react": "^1.82.0",
+    "maplibre-gl": "^6.20.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^10.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.73.0",
+    "vite": "^8.4.0"
+  }
+}
